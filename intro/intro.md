@@ -2,7 +2,7 @@
 title: 'Settling every odd cyclotomic polytope with three distinct primes `\\[1.2ex]\large\itshape`{=latex} An introduction to Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors'
 description: "An accessible introduction to our closed-form algebraic proof that the cyclotomic polytope C_m is not normal for every odd integer m with at least three distinct prime factors, settling the odd half of the Beck and Hosten (2006) problem."
 author: "Michaël Perreault"
-date: "2026-12-07"
+date: "2026-12-08"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -52,7 +52,7 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 
 # Read the research paper {#sec.read .unnumbered}
 
-This introductory text accompanies *Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors*, by Michaël Perreault, stored in the same repository (`paper.md`).
+This introductory text accompanies *Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors*, by Michaël Perreault, archived at [doi:10.5281/zenodo.24962130](https://doi.org/10.5281/zenodo.24962130) and stored in the same repository (`paper.md`).
 
 # References {#sec.refs .unnumbered}
 

@@ -2,7 +2,7 @@
 title: "Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors"
 description: "We prove that for every odd integer m with at least three distinct prime factors, the cyclotomic polytope C_m is not normal, completely settling the odd half of the Beck and Hosten (2006) normality problem via a uniform closed-form Z_2 x Z_2 block construction, Bernstein barycentric positivity, 14 Lean 4 theorems, and zero-float Q(zeta_m) checks up to C_4199."
 author: "Michaël Perreault"
-date: "2026-12-07"
+date: "2026-12-08"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,7 +18,7 @@ date_footer: "YYYY-MM-DD"
 header_title: "Non-normality of all odd cyclotomic polytopes with three distinct primes"
 ---
 
-*Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658.*
+*Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658. Archived at [doi:10.5281/zenodo.24962130](https://doi.org/10.5281/zenodo.24962130).*
 
 **Abstract.** The cyclotomic polytope $C_m = \mathrm{conv}(\mu_m) \subset \mathbb{Z}[\zeta_m] \otimes \mathbb{R} \cong \mathbb{R}^{\varphi(m)}$ is the convex hull of the $m$-th roots of unity, introduced by Beck and Hoşten [BH06] in their study of cyclotomic lattice growth series. A companion paper [Per26] proved that $C_m$ is not normal for every odd $m$ with at least three distinct prime factors satisfying $3 \mid m$ or $385 \mid m$, and conjectured that non-normality holds for every odd $m$ with at least three distinct prime factors. Here we prove that conjecture in full, with zero computer search. For any triple of distinct primes $5 \le p < q < r$, we order $(p, q, r)$ into $(P, Q, R)$ by block density $\rho(n) = \lfloor n/5 \rfloor / n \in [1/7, 1/5]$ and construct an explicit $Z_2 \times Z_2$-symmetric $5 \times 5 \times 5$ block relation $A \in \{-2, -1, 0, 1, 2\}^{P \times Q \times R}$ together with a closed-form 13-entry rational face functional $y = 1 - X$. We prove algebraically that the relations supported on $S = \mathrm{supp}(A)$ form a line spanned by $A$, that all line sums of $y$ vanish identically, and that all 13 entries of $X$ are strictly positive on the entire simplex $1/7 \le a \le b \le g \le 1/5$ via exact integer Bernstein barycentric expansions whose every coefficient is positive. Combining this uniform $p \ge 5$ theorem with the $3 \mid m$ theorem and tensor-lifting lemma of [Per26] proves that $C_m$ is not normal for every odd integer $m$ with at least three distinct prime factors. All 14 core algebraic theorems are machine-checked in Lean 4 (`v4.36.0`, zero external dependencies, zero `sorry`, standard axioms only), and the generated faces are verified in exact zero-float $\mathbb{Q}(\zeta_m)$ arithmetic across eight prime triples from $C_{385}$ to $C_{4199} = C_{13 \cdot 17 \cdot 19}$ ($\varphi(4199) = 3456$).
 

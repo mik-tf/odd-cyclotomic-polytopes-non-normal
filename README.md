@@ -2,9 +2,9 @@
 
 Author: Michaël Perreault (Independent researcher, ORCID https://orcid.org/0009-0003-0017-7658)
 
-Version 1.0, 2026-12-07.
+Version 1.0.1, 2026-12-08.
 
-<DOI badge to be added with the DOI>
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24962130.svg)](https://doi.org/10.5281/zenodo.24962130)
 
 We prove that for every odd integer $m$ with at least three distinct prime factors, the cyclotomic polytope $C_m = \mathrm{conv}(\mu_m)$ is not normal, settling the odd half of the Beck and Hoşten (2006) normality problem with zero computer search. For any three distinct primes $5 \le p < q < r$, sorting by block density $\rho(n) = \lfloor n/5 \rfloor / n \in [1/7, 1/5]$ yields a uniform closed-form $Z_2 \times Z_2$-symmetric $5 \times 5 \times 5$ block Lemma E face $(A, y = 1 - X)$ with $d = 2$, proved strictly positive via positive-coefficient integer Bernstein barycentric expansions and unique in rank by an elementary algebraic argument. Combined with the $3 \mid m$ theorem and tensor-lifting lemma of our companion paper (doi:10.5281/zenodo.24940663), this settles every odd $m$ with at least three distinct prime factors. All 14 core algebraic theorems are machine-checked in Lean 4 (`v4.36.0`, zero external dependencies, zero `sorry`, standard axioms only), and exact zero-float $\mathbb{Q}(\zeta_m)$ checks pass on eight prime triples from $C_{385}$ to $C_{4199} = C_{13 \cdot 17 \cdot 19}$.
 
@@ -20,4 +20,4 @@ Archive contents: `paper.md` and `odd-cyclotomic-polytopes-non-normal.pdf`; `int
 
 ## Cite as
 
-Perreault, M. Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors, version 1.0. https://github.com/mik-tf/odd-cyclotomic-polytopes-non-normal (DOI to be added). See [CITATION.cff](CITATION.cff).
+Perreault, M. Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors, version 1.0.1. Zenodo. https://doi.org/10.5281/zenodo.24962130 (source: https://github.com/mik-tf/odd-cyclotomic-polytopes-non-normal). See [CITATION.cff](CITATION.cff).
