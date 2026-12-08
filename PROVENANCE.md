@@ -21,8 +21,8 @@ Date: 2026-12-07
 
 | Artifact | SHA-256 |
 |---|---|
-| `paper.md` | `55126be579d8f33d2c8def6f0275c989a5192ac21b30b7cc7a496376bef6efa4` |
-| `intro/intro.md` | `7e2f12be9aed95d1d916fe0da8c816ec8576c6a5265463ffd3ebc8b602582a37` |
+| `paper.md` | `129f69aa04787b49e3fa63ffd15d1bb54bcb2aadea8836576448a4b673e65b1e` |
+| `intro/intro.md` | `7184d913b948981e020b2738c2e67fc90693de7aaef0b00f8d8630f475e35873` |
 | `code/verify_universal.py` | `03e937a6d445b8df16358b22af34695c933933f20e600cbfea892dbcc3acb9fa` |
 | `code/universal_verification_results.json` | `bea9c82577b8b3888c21f9196ac05f3986d6b87509b4ad79332713cda3c8a76c` |
 | `lean/FullOddBeckHosten/Core.lean` | `d0b5478ecc22db67dd1bd0c1d3e8be9d7bc84fc6112f29826dc11e04b08a7daf` |

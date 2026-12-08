@@ -30,7 +30,7 @@ The key observation is that every prime $n \ge 5$ can be sliced into four equal 
 
 ![The two slice types of the universal 5x5x5 block construction.](figures/fig1_canonical_slices.pdf){width=96%}
 
-Figure 1 shows the entire combinatorial heart of the proof. Most slices of the box carry the sparse background pattern $S_{\mathrm{bg}}$ (a block version of $\operatorname{diag}(-1, -1, +1, +1)$). Four equal groups of active slices add simple row-and-column potentials that cancel all four diagonal blocks to zero while creating $+2$ and $-2$ entries off the diagonal. That single cancellation simultaneously forces $A$ to be the unique relation on its support and opens enough zero cells in the complement to build a strictly positive slack table $X$.
+Figure 1 shows the entire combinatorial heart of the proof. Most slices of the box carry the sparse background pattern $S_{\mathrm{bg}}$ (a block version of $\mathrm{diag}(-1, -1, +1, +1)$). Four equal groups of active slices add simple row-and-column potentials that cancel all four diagonal blocks to zero while creating $+2$ and $-2$ entries off the diagonal. That single cancellation simultaneously forces $A$ to be the unique relation on its support and opens enough zero cells in the complement to build a strictly positive slack table $X$.
 
 # Thirteen rational formulas and a machine-checked proof {#sec.formulas}
 
