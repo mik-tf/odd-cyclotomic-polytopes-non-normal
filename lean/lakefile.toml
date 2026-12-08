@@ -1,0 +1,6 @@
+name = "FullOddBeckHosten"
+version = "0.1.0"
+defaultTargets = ["FullOddBeckHosten"]
+
+[[lean_lib]]
+name = "FullOddBeckHosten"

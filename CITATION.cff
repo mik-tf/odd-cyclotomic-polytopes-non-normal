@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors"
+type: software
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+abstract: >-
+  We prove that for every odd integer m with at least three distinct prime factors, the cyclotomic polytope C_m is not normal, completely settling the odd half of the Beck and Hosten (2006) normality problem. For any three distinct primes 5 <= p < q < r, sorting by block density floor(n/5)/n into [1/7, 1/5] yields a uniform closed-form Z_2 x Z_2 symmetric 5x5x5 block Lemma E face (A, y = 1 - X) with d = 2, proved strictly positive via positive-coefficient integer Bernstein barycentric expansions and unique in rank by an elementary 10-line algebraic argument. Combined with the 3 | m theorem and tensor-lifting lemma of our companion paper (doi:10.5281/zenodo.24940663), this settles all odd m with at least three distinct prime factors. All 14 core algebraic theorems are machine-checked in Lean 4 v4.36.0 (zero external dependencies, zero sorry, standard axioms only), and zero-float Q(zeta_m) checks pass on eight prime triples up to C_4199 = C_{13*17*19}.
+version: "1.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/mik-tf/odd-cyclotomic-polytopes-non-normal"
+license: CC-BY-4.0
+keywords:
+  - Cyclotomic polytopes
+  - Integer decomposition property
+  - Normal polytopes
+  - Roots of unity
+  - Bernstein positivity
+  - Lean 4
