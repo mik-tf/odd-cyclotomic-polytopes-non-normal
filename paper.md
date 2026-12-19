@@ -1,8 +1,8 @@
 ---
 title: "Non-normality of all odd cyclotomic polytopes with at least three distinct prime factors"
-description: "We prove that for every odd integer m with at least three distinct prime factors, the cyclotomic polytope C_m is not normal, completely settling the odd half of the Beck and Hosten (2006) normality problem via a uniform closed-form Z_2 x Z_2 block construction, Bernstein barycentric positivity, 14 Lean 4 theorems, and zero-float Q(zeta_m) checks up to C_4199."
+description: "We prove that for every odd integer m with at least three distinct prime factors, the cyclotomic polytope C_m is not normal, settling the odd case via a uniform closed-form Z_2 x Z_2 block construction (discovered computationally, verified purely algebraically), Bernstein barycentric positivity, 14 Lean 4 algebraic checks, and exact Q(zeta_m) checks up to C_4199."
 author: "Michaël Perreault"
-date: "2026-12-08"
+date: "2026-12-19"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -18,21 +18,23 @@ date_footer: "YYYY-MM-DD"
 header_title: "Non-normality of all odd cyclotomic polytopes with three distinct primes"
 ---
 
-*Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658. Archived at [doi:10.5281/zenodo.24962130](https://doi.org/10.5281/zenodo.24962130).*
+*Corresponding author: Michaël Perreault, independent researcher, ORCID 0009-0003-0017-7658. Archived at https://doi.org/10.5281/zenodo.24962130.*
 
-**Abstract.** The cyclotomic polytope $C_m = \mathrm{conv}(\mu_m) \subset \mathbb{Z}[\zeta_m] \otimes \mathbb{R} \cong \mathbb{R}^{\varphi(m)}$ is the convex hull of the $m$-th roots of unity, introduced by Beck and Hoşten [BH06] in their study of cyclotomic lattice growth series. A companion paper [Per26] proved that $C_m$ is not normal for every odd $m$ with at least three distinct prime factors satisfying $3 \mid m$ or $385 \mid m$, and conjectured that non-normality holds for every odd $m$ with at least three distinct prime factors. Here we prove that conjecture in full, with zero computer search. For any triple of distinct primes $5 \le p < q < r$, we order $(p, q, r)$ into $(P, Q, R)$ by block density $\rho(n) = \lfloor n/5 \rfloor / n \in [1/7, 1/5]$ and construct an explicit $Z_2 \times Z_2$-symmetric $5 \times 5 \times 5$ block relation $A \in \{-2, -1, 0, 1, 2\}^{P \times Q \times R}$ together with a closed-form 13-entry rational face functional $y = 1 - X$. We prove algebraically that the relations supported on $S = \mathrm{supp}(A)$ form a line spanned by $A$, that all line sums of $y$ vanish identically, and that all 13 entries of $X$ are strictly positive on the entire simplex $1/7 \le a \le b \le g \le 1/5$ via exact integer Bernstein barycentric expansions whose every coefficient is positive. Combining this uniform $p \ge 5$ theorem with the $3 \mid m$ theorem and tensor-lifting lemma of [Per26] proves that $C_m$ is not normal for every odd integer $m$ with at least three distinct prime factors. All 14 core algebraic theorems are machine-checked in Lean 4 (`v4.36.0`, zero external dependencies, zero `sorry`, standard axioms only), and the generated faces are verified in exact zero-float $\mathbb{Q}(\zeta_m)$ arithmetic across eight prime triples from $C_{385}$ to $C_{4199} = C_{13 \cdot 17 \cdot 19}$ ($\varphi(4199) = 3456$).
+**Abstract.** The cyclotomic polytope $C_m = \mathrm{conv}(\mu_m) \subset \mathbb{Z}[\zeta_m] \otimes \mathbb{R} \cong \mathbb{R}^{\varphi(m)}$ is the convex hull of the $m$-th roots of unity, introduced by Beck and Hoşten [BH06] in their study of cyclotomic lattice growth series. A companion paper [Per26] proved that $C_m$ is not normal for every odd $m$ with at least three distinct prime factors satisfying $3 \mid m$ or $385 \mid m$, and conjectured that non-normality holds for every odd $m$ with at least three distinct prime factors. Here we prove that conjecture in full by a uniform closed-form algebraic construction (discovered computationally from small prime-triple witnesses, after which the proof and verification require no computer search). For any triple of distinct primes $5 \le p < q < r$, we order $(p, q, r)$ into $(P, Q, R)$ by block density $\rho(n) = \lfloor n/5 \rfloor / n \in [1/7, 1/5]$ and construct an explicit $Z_2 \times Z_2$-symmetric $5 \times 5 \times 5$ block relation $A \in \{-2, -1, 0, 1, 2\}^{P \times Q \times R}$ together with a closed-form 13-entry rational face functional $y = 1 - X$. We prove algebraically that the relations supported on $S = \mathrm{supp}(A)$ form a line spanned by $A$, that all line sums of $y$ vanish identically, and that all 13 entries of $X$ are strictly positive on the entire simplex $1/7 \le a \le b \le g \le 1/5$ via exact integer Bernstein barycentric expansions whose every coefficient is positive. Combining this uniform $p \ge 5$ theorem with the $3 \mid m$ theorem and tensor-lifting lemma of [Per26] proves that $C_m$ is not normal for every odd integer $m$ with at least three distinct prime factors. Fourteen core algebraic theorems (the prime density band, barycentric bijection, Bernstein positivity of all 13 entries, all 16 orbit line-sum identities, and the 4-block cancellation step `four_block_uniqueness` of Lemma 2) are machine-checked in Lean 4 (`v4.36.0`, zero external dependencies, zero `sorry`, standard axioms only), while the full bipartite-graph connectivity and potential-propagation argument of Lemma 2 and the box-model reductions of [Per26] are proved on paper; the generated faces are also verified in exact zero-float $\mathbb{Q}(\zeta_m)$ arithmetic across eight prime triples from $C_{385}$ to $C_{4199} = C_{13 \cdot 17 \cdot 19}$ ($\varphi(4199) = 3456$). Version 1.1 corrects four statements of version 1.0.1; see the Version history.
 
 **Keywords.** Cyclotomic polytopes; Integer decomposition property; Normal polytopes; Roots of unity; Bernstein positivity; Lean 4.
+
+*Version 1.1, 2026-12-19. This work is licensed under CC BY 4.0. Archived at https://doi.org/10.5281/zenodo.24962130.*
 
 # Introduction {#sec.intro}
 
 Let $\mu_m = \{1, \zeta_m, \dots, \zeta_m^{m-1}\}$ be the $m$-th roots of unity in the cyclotomic ring $L_m = \mathbb{Z}[\zeta_m]$, viewed as a lattice of rank $\varphi(m)$ inside $V_m = L_m \otimes_{\mathbb{Z}} \mathbb{R}$. The *cyclotomic polytope* is the lattice polytope $C_m = \mathrm{conv}(\mu_m)$. A lattice polytope $P$ is *normal* (has the integer decomposition property) if for every integer $h \ge 1$, every lattice point in the dilation $hP \cap L_m$ can be written as a sum of $h$ lattice points of $P \cap L_m$ [BG09].
 
-Beck and Hoşten [BH06] proved that $C_m$ is normal when $m$ is a prime power and asked when $C_m$ fails to be normal in general, noting that non-normality already obstructs direct Ehrhart-series interpretations of the growth series of $L_m$. For $m$ with at most two distinct prime factors, $C_m$ is normal when $m = p^a$ and also for $m = 2p^a$, while for three distinct primes $m = 105 = 3 \cdot 5 \cdot 7$, our companion paper [Per26] gave the first proof of non-normality and extended it via two-axis extender tables (Lemma XX) and tensor lifting (Lemma T) to every odd $m$ with at least three distinct prime factors such that $3 \mid m$ or $385 \mid m$.
+Beck and Hoşten [BH06, Theorem 7, Lemma 11, and Theorem 13] proved that $C_m$ is normal whenever $m$ has at most two distinct odd prime factors (that is, $m = 2^a$, $p^b$, $2^a p^b$, $p^b q^c$, or $2^a p^b q^c$ for distinct odd primes $p, q$), because $C_m$ then decomposes as a free sum of copies of $C_{\mathrm{rad}(m)}$ whose vertex matrix is totally unimodular. When $m$ has at least three distinct odd prime factors, total unimodularity fails [BH06, Section 3], and Beck and Hoşten flagged $m = 105 = 3 \cdot 5 \cdot 7$ as the first open case (noting a remark of Sullivant linking normality of $C_{105}$ to Parker's Conjecture 1). Our companion paper [Per26] gave the first proof of non-normality for $C_{105}$ and extended it via two-axis extender tables (Lemma XX) and tensor lifting (Lemma T) to every odd $m$ with at least three distinct prime factors such that $3 \mid m$ or $385 \mid m$.
 
 That paper left open all odd $m$ with at least three distinct prime factors whose smallest prime is at least $5$ and which are not divisible by $385$, starting at $m = 455 = 5 \cdot 7 \cdot 13$ and $m = 1001 = 7 \cdot 11 \cdot 13$, and conjectured that every odd $m$ with at least three distinct prime factors fails to be normal.
 
-In this paper we settle the entire odd case completely and unconditionally, replacing computer-searched extender tables with a single uniform closed-form algebraic family:
+In this paper we settle the entire odd case completely and unconditionally, replacing computer-searched extender tables with a single uniform closed-form algebraic family (discovered computationally from small prime-triple examples, while its proof and verification are purely algebraic and require no search):
 
 **Theorem 1 (Full odd Beck-Hoşten theorem).** *For every odd integer $m$ with at least three distinct prime factors, the cyclotomic polytope $C_m$ is not normal.*
 
@@ -195,7 +197,13 @@ Figure 2 illustrates both halves of the argument: panel (a) displays $\rho(p) = 
 
 # Exact zero-float $\mathbb{Q}(\zeta_m)$ checks {#sec.checks}
 
-Although the proof of Theorems 1 and 2 is completely algebraic and requires no computer search, we independently tested the explicit certificates generated by `code/verify_universal.py` against the exact zero-float cyclotomic-field verifier of [Per26] across eight prime triples spanning smallest primes $p \in \{5, 7, 11, 13\}$. For each triple, the verifier constructs $\Phi_m(x)$ by exact polynomial division, extends $y$ to a $\mathbb{Q}$-linear functional on the power basis of $\mathbb{Q}(\zeta_m)$, checks $y \le 1$ on all $m$ roots with equality exactly on $S$, computes the exact rational rank $\mathrm{rank}(S) = |S| - 1$, confirms $\gcd(A) = 1$ with $d = 2$ dividing both signs, and verifies integrality of the non-decomposable point $\alpha \in h C_m \cap L_m$.
+Although the proof of Theorems 1 and 2 is purely algebraic and its verification requires no computer search (computation was used only to discover the uniform $5 \times 5 \times 5$ block template from small examples), we independently tested the explicit certificates generated by `code/verify_universal.py` against the exact zero-float cyclotomic-field verifier of [Per26] across eight prime triples spanning smallest primes $p \in \{5, 7, 11, 13\}$. For each triple, the verifier constructs $\Phi_m(x)$ by exact polynomial division, extends $y$ to a $\mathbb{Q}$-linear functional on the power basis of $\mathbb{Q}(\zeta_m)$, checks $y \le 1$ on all $m$ roots with equality exactly on $S$, computes the exact rational rank $\mathrm{rank}(S) = |S| - 1$, confirms $\gcd(A) = 1$ with $d = 2$ dividing both signs, and verifies integrality of the non-decomposable point $\alpha \in h C_m \cap L_m$.
+
+![Zero-float Q(zeta_m) verification ladder from C_385 to C_4199.](figures/fig3_verification_ladder.pdf){width=94%}
+
+Figure 3 summarizes the scaling of $\varphi(m)$, the tight support $|S|$, and the witness degree $h$ across all eight verified prime triples, confirming that the closed-form support and degree formulas of Section 3 match every exact run with zero discrepancy.
+
+Because the verifier works entirely over $\mathbb{Q}$ using exact polynomial reduction modulo $\Phi_m(x)$ and exact rational rank computation, each pass provides an independent check of the algebraic identities in Sections 3 through 5. Across all eight verified prime triples, the minimum functional value $y_{\min}$ remains bounded in $[-3.375, -2.500]$ and the exact rational rank equals $|S| - 1$ in every dimension up to $\varphi(4199) = 3456$. Table 1 collects the exact invariants and runtimes for each triple.
 
 | $m$ | Primes | Box $P \times Q \times R$ | $\varphi(m)$ | $|S|$ | $h$ | $y_{\min}$ | Exact check |
 |---:|---|---|---:|---:|---:|---:|---|
@@ -210,10 +218,6 @@ Although the proof of Theorems 1 and 2 is completely algebraic and requires no c
 
 *Table 1. Zero-float exact verification of the uniform closed-form Lemma E faces ($d = 2$) across eight prime triples from $C_{385}$ to $C_{4199}$. Machine-readable summary archived in `code/universal_verification_results.json`.*
 
-![Zero-float Q(zeta_m) verification ladder from C_385 to C_4199.](figures/fig3_verification_ladder.pdf){width=96%}
-
-Figure 3 summarizes the scaling of $\varphi(m)$, the tight support $|S|$, and the witness degree $h$ across all eight verified prime triples, confirming that the closed-form support and degree formulas match every exact run with zero discrepancy.
-
 # Lean 4 machine-checked algebraic core {#sec.lean}
 
 The directory `lean/` contains a self-contained Lean 4 (`v4.36.0`, zero external dependencies) formalization in `lean/FullOddBeckHosten/Core.lean`, configured by `lean/lakefile.toml` and `lean/lean-toolchain` and audited by `lean/AxiomCheck.lean`. Fourteen theorems compile cleanly via `lake build && lake env lean AxiomCheck.lean` with zero `sorry` and depend only on the standard axioms `[propext, Classical.choice, Quot.sound]`:
@@ -224,16 +228,17 @@ The directory `lean/` contains a self-contained Lean 4 (`v4.36.0`, zero external
 - `all_16_line_sum_identities`: exact cleared-denominator polynomial verification of all 16 orbit line-sum equations (Lemma 3(1)).
 - `four_block_uniqueness` and `relation_sum_zero_and_d2`: the core 4-block cancellation step of Lemma 2 plus $\sum A = 0$, $\gcd(1, 2) = 1$, and $2 \mid \pm 2$.
 
+The full bipartite-graph connectivity and potential-propagation argument of Lemma 2 (reducing an arbitrary box relation supported on $S$ to the 4-block system) and the cyclotomic box-model reductions from [Per26] are proved in the text above rather than formalized in Lean.
+
 # The even case and remaining open frontier {#sec.even}
 
-Theorem 1 completely settles normality of $C_m$ for all odd $m$ with at least three distinct prime factors. Two regimes of the Beck and Hoşten normality problem remain open:
+Combined with Beck and Hoşten's theorem establishing normality whenever $m$ has at most two distinct odd prime factors [BH06, Theorem 7, Lemma 11, and Theorem 13] (which in particular covers every odd $m = p^a$ and $m = p^a q^b$), Theorem 1 completely characterizes normality for all odd integers $m \ge 1$: an odd cyclotomic polytope $C_m$ is normal if and only if $m$ has at most two distinct prime factors.
 
-1. **Odd $m = p^a q^b$ with exactly two distinct odd prime factors:** No non-normal example is known, and normality is open beyond small cases.
-2. **Even $m$:** When $m$ is even, $-1 \in \mu_m$ makes $C_m$ centrally symmetric ($C_m = -C_m$). Consequently every functional $y$ with $\max y = 1$ automatically satisfies $y \ge -1$, and the one-sided faces used here (which attain $y_{\min} \in [-3.375, -2.5]$) do not directly transfer to even $m$. Whether $C_m$ is normal for even $m$ with three or more odd prime factors (starting at $m = 210 = 2 \cdot 3 \cdot 5 \cdot 7$) remains open.
+The sole remaining open regime after this paper is even $m$ with at least three distinct odd prime factors (starting at $m = 210 = 2 \cdot 3 \cdot 5 \cdot 7$). When $m$ is even, $-1 \in \mu_m$ makes $C_m$ centrally symmetric ($C_m = -C_m$). Consequently every functional $y$ with $\max y = 1$ automatically satisfies $y \ge -1$, and the one-sided faces used here (which attain $y_{\min} \in [-3.375, -2.5]$) do not directly transfer to even $m$.
 
 # Reproducibility and archive contents {#sec.repro}
 
-The archive contains `paper.md`, the companion introduction `intro/intro.md`, the Lean 4 project (`lean/FullOddBeckHosten/Core.lean`, `lean/FullOddBeckHosten.lean`, `lean/AxiomCheck.lean`, `lean/lakefile.toml`, `lean/lean-toolchain`), the exact generator/verifier `code/verify_universal.py` and verification output `code/universal_verification_results.json`, and the figure script `make_figures.py` with its outputs in `figures/`.
+The archive contains `paper.md`, the companion introduction `intro/intro.md`, the Lean 4 project (`lean/FullOddBeckHosten/Core.lean`, `lean/FullOddBeckHosten.lean`, `lean/AxiomCheck.lean`, `lean/lakefile.toml`, `lean/lean-toolchain`), the exact generator/verifier `code/verify_universal.py` and verification output `code/universal_verification_results.json`, and the figure scripts `make_figures.py` and `figures/make_figures.py` with their outputs in `figures/` and `intro/figures/`.
 
 # Acknowledgements {#sec.ack .unnumbered}
 
@@ -245,7 +250,15 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 
 # References {#sec.refs .unnumbered}
 
-- [BG09] W. Bruns and J. Gubeladze, *Polytopes, Rings, and K-Theory*, Springer Monographs in Mathematics, Springer, New York, 2009. [doi:10.1007/b105283](https://doi.org/10.1007/b105283)
-- [BH06] M. Beck and S. Hoşten, "Cyclotomic polytopes and growth series of cyclotomic lattices", *Math. Res. Lett.* 13 (2006), no. 4, 607 to 622. [doi:10.48550/arXiv.math/0508136](https://doi.org/10.48550/arXiv.math/0508136)
-- [dMU21] L. de Moura and S. Ullrich, "The Lean 4 theorem prover and programming language", in: *Automated Deduction (CADE 28)*, LNCS 12699, Springer, 2021, 625 to 635. [doi:10.1007/978-3-030-79876-5_37](https://doi.org/10.1007/978-3-030-79876-5_37)
-- [Per26] M. Perreault, *Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m*, Zenodo, 2026. [doi:10.5281/zenodo.24940663](https://doi.org/10.5281/zenodo.24940663)
+- [BG09] W. Bruns and J. Gubeladze, *Polytopes, Rings, and K-Theory*, Springer Monographs in Mathematics, Springer, New York, 2009. https://doi.org/10.1007/b105283
+- [BH06] M. Beck and S. Hoşten, "Cyclotomic polytopes and growth series of cyclotomic lattices", *Math. Res. Lett.* 13 (2006), no. 4, 607 to 622. https://doi.org/10.48550/arXiv.math/0508136
+- [dMU21] L. de Moura and S. Ullrich, "The Lean 4 theorem prover and programming language", in: *Automated Deduction (CADE 28)*, LNCS 12699, Springer, 2021, 625 to 635. https://doi.org/10.1007/978-3-030-79876-5_37
+- [Per26] M. Perreault, *Non-normal cyclotomic polytopes for odd m with at least three distinct primes and 3 | m or 385 | m*, Zenodo, 2026. https://doi.org/10.5281/zenodo.24940663
+
+# Version history {#sec.version-history .unnumbered}
+
+**Version 1.1 (19 December 2026).** Corrects four statements of version 1.0.1 without changing any theorem, formula, proof, Lean file, or verified witness: (1) corrects the Introduction to state accurately that Beck and Hoşten [BH06] proved normality for every $m$ with at most two distinct odd prime factors (not only prime powers and $2p^a$); (2) removes the contradictory listing of odd $m = p^a q^b$ as an open frontier in Section 9 and the companion introduction, since Beck and Hoşten already established normality for at most two distinct odd prime factors, leaving only even $m$ with at least three distinct odd prime factors open after this paper; (3) clarifies that the uniform $5 \times 5 \times 5$ block template was discovered computationally from small examples while the proof and verification require no computer search; and (4) states the exact scope of the Lean 4 formalization plainly (polynomial identities, Bernstein positivity, and the `four_block_uniqueness` core step of Lemma 2, while the full graph-connectivity and potential-propagation argument of Lemma 2 is proved on paper). Also updates canonical page-1 front matter, removes an internal paper-number comment from `make_figures.py`, adds `figures/make_figures.py` beside the compiled figures, and formats reference DOIs as plain URLs.
+
+**Version 1.0.1 (8 December 2026).** Added the Zenodo concept DOI to the manuscript and release metadata.
+
+**Version 1.0 (8 December 2026).** Initial public release.

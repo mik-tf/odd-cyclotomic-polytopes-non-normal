@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the three publication-grade vector figures for Paper 16 (Full Odd Beck-Hosten Theorem)."""
+"""Generate the three publication-grade vector figures for Non-normality of all odd cyclotomic polytopes (Full Odd Beck-Hosten Theorem)."""
 from pathlib import Path
 import numpy as np
 import matplotlib
